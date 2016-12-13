@@ -1,6 +1,6 @@
 # User stories
 
-1. [[Challenge views]]
+1. [[[US] Challenge views]]
 1. [[Sign in / Sing up]]
 1. [[Challenge management]]
 1. [[To challenge / Accept challenge]]
