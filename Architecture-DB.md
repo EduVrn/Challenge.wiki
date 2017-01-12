@@ -1,6 +1,6 @@
 База данных имеет два принципа хранения наборов:
-1. parent <-> children (древовидная структура)
-2. relationship (по attribute_id)
+- parent <-> children (древовидная структура)
+- relationship (по attribute_id)
 
 Следующие связи представлены в виде древовидной структуре:
 - User -> ChallengeDefinition (Созданные пользователем Challenge)
